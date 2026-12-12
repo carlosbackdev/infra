@@ -48,7 +48,7 @@ services:
       PHONE: ${PHONE}
       STORE_LOGO_URL: ${STORE_LOGO_URL}
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
     networks:
       - default
   dropshop-frontend:
